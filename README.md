@@ -1,3 +1,4 @@
+> Ce dépôt est archivé. Suite du projet : https://github.com/DrZanzine/registres-ouverts
 # registres-ouverts
 
 **Outillage publique et banc d'essai pour la lecture automatique et indexations de registres d'état civil anciens.**
